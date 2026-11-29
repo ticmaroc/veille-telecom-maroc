@@ -1,5 +1,5 @@
 # 📡 Observatoire Télécom Maroc
-*Mise à jour : 29/11/2026 06:23*
+*Mise à jour : 29/11/2026 20:18*
 
 | Service | Détails (Data, Heures, Prix) |
 | :--- | :--- |
